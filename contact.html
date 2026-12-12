@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | WeatherWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">WeatherWise</div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="weather.html">Weather</a>
+            <a href="climate.html">Climate</a>
+            <a href="instruments.html">Instruments</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero contact-hero">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1>Contact WeatherWise</h1>
+        <p>
+            Have a question or want to learn more about weather and climate?
+            We'd love to hear from you.
+        </p>
+    </section>
+
+    <main>
+
+        <!-- Contact Form -->
+        <section class="content-section contact-section">
+
+            <div class="section-heading">
+                <h2>Send Us a Message</h2>
+                <p class="section-description">
+                    Fill in the form below to share your questions,
+                    suggestions or feedback.
+                </p>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="weather">Weather</option>
+                        <option value="climate">Climate</option>
+                        <option value="instruments">Weather Instruments</option>
+                        <option value="general">General Enquiry</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-group radio-group">
+                    <legend>What type of message are you sending?</legend>
+
+                    <label>
+                        <input type="radio" name="message-type"
+                            value="question" required>
+                        Question
+                    </label>
+
+                    <label>
+                        <input type="radio" name="message-type"
+                            value="suggestion">
+                        Suggestion
+                    </label>
+
+                    <label>
+                        <input type="radio" name="message-type"
+                            value="feedback">
+                        Feedback
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Send Message
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="content-section faq-section">
+
+            <div class="section-heading">
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-description">
+                    Find answers to some common questions about WeatherWise.
+                </p>
+            </div>
+
+            <div class="faq-container">
+
+                <details class="faq-item">
+                    <summary>What is WeatherWise?</summary>
+                    <p>
+                        WeatherWise is an educational website that introduces
+                        visitors to weather, climate and the instruments used
+                        to measure atmospheric conditions.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is the difference between weather and climate?</summary>
+                    <p>
+                        Weather describes the short-term atmospheric conditions
+                        of a place, while climate describes the average weather
+                        patterns of a region over a long period.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Why are weather instruments important?</summary>
+                    <p>
+                        Weather instruments help measure conditions such as
+                        temperature, air pressure, humidity, wind speed and
+                        rainfall. These measurements support weather forecasting
+                        and research.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Who can use WeatherWise?</summary>
+                    <p>
+                        WeatherWise is designed for students, teachers and
+                        anyone interested in learning the basics of weather
+                        and climate.
+                    </p>
+                </details>
+
+            </div>
+        </section>
+
+        <!-- About the Team -->
+        <section class="content-section team-section">
+
+            <div class="section-heading">
+                <h2>Meet Our Team</h2>
+                <p class="section-description">
+                    The people behind WeatherWise and its development.
+                </p>
+            </div>
+
+            <div class="team-grid">
+
+                <div class="team-card">
+                    <div class="team-photo">
+                        <span>Photo Coming Soon</span>
+                    </div>
+                    <h3>Lloyd</h3>
+                    <p>Website Team Member</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-photo">
+                        <span>Photo Coming Soon</span>
+                    </div>
+                    <h3>Joel</h3>
+                    <p>Website Team Member</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-photo">
+                        <span>Photo Coming Soon</span>
+                    </div>
+                    <h3>Dan</h3>
+                    <p>Website Team Member</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-photo">
+                        <span>Photo Coming Soon</span>
+                    </div>
+                    <h3>Abdi</h3>
+                    <p>Website Team Member</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 WeatherWise. All Rights Reserved.</p>
+        <p>Understanding Weather. Exploring Climate.</p>
+    </footer>
+
+</body>
+</html>
