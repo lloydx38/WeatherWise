@@ -1,20 +1,17 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WeatherWise | Weather & Climate Basics</title>
+    <title>WeatherWise | Weather &amp; Climate Basics</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<body class="page-home">
 
-<body>
-
-    <!-- Navigation -->
     <header class="header">
         <a href="index.html" class="logo">Weather<span>Wise.</span></a>
 
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Primary Navigation">
             <a href="index.html" class="active">Home</a>
             <a href="weather.html">Weather</a>
             <a href="climate.html">Climate</a>
@@ -23,7 +20,6 @@
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <main>
 
         <section class="hero">
@@ -51,50 +47,53 @@
                 </div>
             </div>
 
-            <div class="hero-visual">
-                <div class="weather-icon">☁️</div>
-                <p>WeatherWise</p>
-                <span>Knowledge starts here.</span>
-            </div>
+            <figure class="hero-media">
+                <img src="images/golden-hour.jpg" alt="Golden sunset sky with warm amber clouds and blue upper atmosphere">
+                <figcaption>Golden Hour Sky: Warm solar glow meets cool upper air</figcaption>
+            </figure>
         </section>
 
-        <!-- Introduction -->
         <section class="intro">
             <p class="eyebrow">THE FUNDAMENTALS</p>
             <h2>Two concepts. One planet.</h2>
 
-            <p>
+            <p class="section-intro-copy">
                 Weather and climate are closely connected, but they
-                describe different things. Understanding the difference
-                helps us understand our environment.
+                describe different timescales. Understanding how they
+                differ helps explain daily forecasts and long-term patterns.
             </p>
+
+            <ul class="highlights-list">
+                <li><strong>Weather:</strong> Short-term conditions in the atmosphere at a specific place and time.</li>
+                <li><strong>Climate:</strong> Long-term average weather patterns over 30 years or more.</li>
+                <li><strong>Observation:</strong> Ground stations and instruments track changes every day.</li>
+            </ul>
 
             <div class="concept-grid">
 
                 <article class="concept-card">
-                    <div class="card-icon">🌦️</div>
+                    <p class="card-badge">SHORT-TERM</p>
                     <h3>Weather</h3>
                     <p>
                         Weather describes the short-term condition
                         of the atmosphere at a particular place and time.
                     </p>
-                    <a href="weather.html">Explore weather →</a>
+                    <a href="weather.html">Explore weather &rarr;</a>
                 </article>
 
                 <article class="concept-card">
-                    <div class="card-icon">🌍</div>
+                    <p class="card-badge">LONG-TERM</p>
                     <h3>Climate</h3>
                     <p>
                         Climate describes the long-term patterns
                         of weather in a particular region.
                     </p>
-                    <a href="climate.html">Explore climate →</a>
+                    <a href="climate.html">Explore climate &rarr;</a>
                 </article>
 
             </div>
         </section>
 
-        <!-- Topics -->
         <section class="topics">
             <p class="eyebrow">WHAT YOU WILL LEARN</p>
             <h2>Explore the essentials</h2>
@@ -102,25 +101,25 @@
             <div class="topic-grid">
 
                 <article class="topic-card">
-                    <span>🌡️</span>
+                    <p class="topic-tag">THERMAL</p>
                     <h3>Temperature</h3>
                     <p>Understanding how hot or cold the atmosphere is.</p>
                 </article>
 
                 <article class="topic-card">
-                    <span>💧</span>
+                    <p class="topic-tag">MOISTURE</p>
                     <h3>Humidity</h3>
                     <p>Discovering the amount of water vapour in the air.</p>
                 </article>
 
                 <article class="topic-card">
-                    <span>🌧️</span>
+                    <p class="topic-tag">RAINFALL</p>
                     <h3>Precipitation</h3>
                     <p>Understanding rain, snow and other forms of precipitation.</p>
                 </article>
 
                 <article class="topic-card">
-                    <span>💨</span>
+                    <p class="topic-tag">AIRFLOW</p>
                     <h3>Wind</h3>
                     <p>Learning how air moves through the atmosphere.</p>
                 </article>
@@ -130,11 +129,10 @@
 
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <a href="index.html" class="logo">Weather<span>Wise.</span></a>
         <p>Making weather and climate easier to understand.</p>
-        <p class="copyright">© 2026 WeatherWise. All rights reserved.</p>
+        <p class="copyright">&copy; 2026 WeatherWise. All rights reserved.</p>
     </footer>
 
 </body>
